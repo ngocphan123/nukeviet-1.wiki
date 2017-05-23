@@ -1,7 +1,8 @@
 Welcome to the nukeviet-1 wiki!
 ### Các công việc dự định làm:
 *sửa reload kết quả của thăm dò ý kiến
-
+### Thêm 1 số thông tin bảng nv4_users_field
+ALTER TABLE nv4_users_field ADD system TINYINT(1) UNSIGNED NOT NULL DEFAULT '0' COMMENT 'trường dữ liệu hệ thống' AFTER default_value; <br/>
 `INSERT INTO `nv4_users_field` (`fid`, `field`, `weight`, `field_type`, `field_choices`, `sql_choices`, `match_type`, `match_regex`, `func_callback`, `min_length`, `max_length`, `required`, `show_register`, `user_editable`, `show_profile`, `class`, `language`, `default_value`, `system`) VALUES`
 `(5, 'answer', 4, 'textbox', '', '', 'none', '', '', 0, 255, 1, 1, 1, 1, 'input', 'a:1:{s:2:"vi";a:2:{i:0;s:11:"Trả lời";i:1;s:0:"";}}', '', 1),`
 `(4, 'question', 3, 'textbox', '', '', 'none', '', '', 0, 255, 1, 1, 1, 1, 'input', 'a:1:{s:2:"vi";a:2:{i:0;s:22:"Câu hỏi bảo mật";i:1;s:0:"";}}', '', 1),`
